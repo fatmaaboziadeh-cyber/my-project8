@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>آلة حاسبة تفاعلية - JavaScript</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="page-wrapper">
+    <div class="workspace">
+      <section class="calculator" aria-label="آلة حاسبة">
+        <header class="calc-header">
+          <h1>آلة حاسبة بلغة JAVASCRIPT</h1>
+        </header>
+
+        <div class="screen">
+          <div class="previous-display" id="previousDisplay"></div>
+          <div class="current-display" id="currentDisplay">0</div>
+        </div>
+
+        <div class="keypad">
+          <button type="button" class="btn btn-clear" id="clearBtn">C</button>
+          <button type="button" class="btn btn-delete" id="backspaceBtn" aria-label="حذف">⌫</button>
+          <button type="button" class="btn btn-extra" id="signBtn">+/-</button>
+          <button type="button" class="btn btn-op" data-operator="/">÷</button>
+
+          <button type="button" class="btn btn-extra" data-paren="(">(</button>
+          <button type="button" class="btn btn-extra" data-paren=")">)</button>
+          <button type="button" class="btn btn-op" data-operator="%">%</button>
+          <button type="button" class="btn btn-op" data-operator="*">×</button>
+
+          <button type="button" class="btn btn-num" data-number="7">7</button>
+          <button type="button" class="btn btn-num" data-number="8">8</button>
+          <button type="button" class="btn btn-num" data-number="9">9</button>
+          <button type="button" class="btn btn-op" data-operator="-">-</button>
+
+          <button type="button" class="btn btn-num" data-number="4">4</button>
+          <button type="button" class="btn btn-num" data-number="5">5</button>
+          <button type="button" class="btn btn-num" data-number="6">6</button>
+          <button type="button" class="btn btn-op" data-operator="+">+</button>
+
+          <button type="button" class="btn btn-num" data-number="1">1</button>
+          <button type="button" class="btn btn-num" data-number="2">2</button>
+          <button type="button" class="btn btn-num" data-number="3">3</button>
+          <button type="button" class="btn btn-equals" id="equalsBtn">=</button>
+
+          <button type="button" class="btn btn-num btn-zero" data-number="0">0</button>
+          <button type="button" class="btn btn-num" data-number=".">.</button>
+        </div>
+      </section>
+
+      <aside class="history-panel" aria-label="سجل العمليات الحسابية">
+        <div class="history-header">
+          <h2>سجل العمليات</h2>
+          <button type="button" class="btn-clear-history" id="clearHistoryBtn">مسح السجل</button>
+        </div>
+        <ul class="history-list" id="historyList"></ul>
+      </aside>
+    </div>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
